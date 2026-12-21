@@ -97,7 +97,8 @@ The project uses DistilBERT, a lightweight transformer-based language model desi
 
 ### System Architecture
 
-![Model Architecture](images/modules.png)
+![Model Architecture](modules.png)
+
 ### Model Workflow
 
 **Step 1: Data Collection**
