@@ -95,6 +95,9 @@ The project uses DistilBERT, a lightweight transformer-based language model desi
 
 **Base Model:** `distilbert-base-uncased`
 
+### System Architecture
+
+![Model Architecture](images/module.png)
 ### Model Workflow
 
 **Step 1: Data Collection**
